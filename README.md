@@ -8,9 +8,9 @@ I trained as a mechanical engineer, then took an MSc in Robotics at the Universi
 
 **Hiring for robotics, Physical AI, perception or control? [Message me on LinkedIn](https://www.linkedin.com/in/pkm29).** I'm based in India and available immediately.
 
-## See two of them run
+## Two robots at work
 
-| Gemini plans, physics approves, the arm packs | A VLA model sorts a block by its weight |
+| Gemini plans, physics approves, the arm packs | A VLA model sorts blocks by feel |
 |---|---|
 | [<img src="assets/packing.gif" width="100%" alt="A robot arm places toilet paper, two cans, an onion and an egg in a clear bag, then lifts the bag by its handle.">](https://github.com/peeyushkumarmisra/Physics-Aware-VLM-Packing) | [<img src="https://raw.githubusercontent.com/peeyushkumarmisra/VLA-Visual-Haptics/main/media/demo.gif" width="100%" alt="A robot arm squeezes and lifts a purple block, then drops it in the blue bin.">](https://github.com/peeyushkumarmisra/VLA-Visual-Haptics) |
 
@@ -20,9 +20,9 @@ I trained as a mechanical engineer, then took an MSc in Robotics at the Universi
 |---|---|---|---|
 | State estimation | [physics-informed-manipulator-ids](https://github.com/peeyushkumarmisra/physics-informed-manipulator-ids) | MSc dissertation. Detects tampered joint data on a 7-DOF KUKA iiwa by comparing it with the arm's physics. | **All 6 attacks detected** within 20 to 30 ms in the test run, 0.55% false positives |
 | Robot learning | [VLA-Visual-Haptics](https://github.com/peeyushkumarmisra/VLA-Visual-Haptics) | A vision-language-action model senses softness and weight by handling a block, then sorts it from a written instruction. | **81% success** on unseen blocks, zero wrong bins, trained on a 4 GB GPU |
-| Manipulation | [Physics-Aware-VLM-Packing](https://github.com/peeyushkumarmisra/Physics-Aware-VLM-Packing) | Gemini plans the packing order, a physics check approves every placement, and a UR5e packs the bag. | **5 to 8 of 8 orders completed** once refusals went back to Gemini, nothing broken |
+| Manipulation | [Physics-Aware-VLM-Packing](https://github.com/peeyushkumarmisra/Physics-Aware-VLM-Packing) | Gemini plans the packing order, a physics check approves every placement, and a UR5e packs the bag. | **8 of 8 orders completed**, up from 5, once refusals went back to Gemini. Nothing broken |
 | Navigation | [autonomous-navigation-security](https://github.com/peeyushkumarmisra/autonomous-navigation-security) | An inspection robot detects tampered machines and stops when its own wheels or gyro are faked. | **10 of 10 machines inspected**, 2% false alarms, all four attacks on the robot caught within 15 s |
-| Control | [fault-tolerant-controllers-broken-elbow](https://github.com/peeyushkumarmisra/fault-tolerant-controllers-broken-elbow) | Ten controllers, from PID to reinforcement learning, benchmarked on an arm that loses its elbow mid-move. | **Planning beats tuning**: a planned recovery cut the stray from 57 to 70 cm down to about 43 cm |
+| Control | [fault-tolerant-controllers-broken-elbow](https://github.com/peeyushkumarmisra/fault-tolerant-controllers-broken-elbow) | Ten controllers, from PID to reinforcement learning, benchmarked on an arm that loses its elbow mid-move. | **Planning beats tuning**: a planned recovery took eight controllers to about 43 cm of deviation, from 57 cm or more |
 
 ## Earlier work
 
