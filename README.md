@@ -4,7 +4,7 @@
 
 **I build robot systems end to end: perception, learned policies, planning, control, and the safety layer that can overrule them.**
 
-Five working systems so far, built in Gazebo and MuJoCo with ROS 2, C++ and PyTorch. My latest packs groceries: Gemini plans, a UR5e packs, and when the toilet paper won't fit, Gemini hears why and plans again.
+Five working systems so far, built in the Gazebo and MuJoCo simulators with ROS 2, C++ and PyTorch. My latest packs groceries: Gemini plans, a UR5e packs, and when the toilet paper won't fit, Gemini hears why and plans again.
 
 **Building robots? [Message me on LinkedIn](https://www.linkedin.com/in/pkm29).** I'm based in India and available immediately.
 
@@ -21,7 +21,7 @@ Five working systems so far, built in Gazebo and MuJoCo with ROS 2, C++ and PyTo
 | State estimation | [**Physics-informed intrusion detection**](https://github.com/peeyushkumarmisra/physics-informed-manipulator-ids)<br>MSc dissertation. Detects tampered joint data on a 7-DOF KUKA iiwa by comparing it with the arm's physics. C++, ROS 2, Pinocchio | **All 6 attacks detected** in a Gazebo run, 25 ms on average, at 0.55% false positives |
 | Robot learning | [**Visual-Haptics VLA**](https://github.com/peeyushkumarmisra/VLA-Visual-Haptics)<br>A vision-language-action model that senses softness and weight by handling an object, then sorts it from a written instruction. PyTorch, ONNX Runtime, Gazebo | **81% success on unseen blocks**, zero wrong bins, trained on a 4 GB GPU |
 | Manipulation | [**Physics-Aware VLM Packing**](https://github.com/peeyushkumarmisra/Physics-Aware-VLM-Packing)<br>Gemini plans the packing order, a physics check approves every placement, and a UR5e packs and lifts the bag. MuJoCo, Python | **8 of 8 orders packed**, nothing broken, 411 passing tests |
-| Navigation | [**Autonomous Navigation Security**](https://github.com/peeyushkumarmisra/autonomous-navigation-security)<br>An inspection robot that detects tampered machines and stops when its own wheels or gyro are faked. Nav2, Gazebo, C++ | **10 of 10 machines inspected** at 2% false alarms, all four attacks on the robot caught in 5 to 15 s |
+| Navigation | [**Autonomous Navigation Security**](https://github.com/peeyushkumarmisra/autonomous-navigation-security)<br>An inspection robot that detects tampered machines and stops when its own wheels or gyro are faked. Nav2, Gazebo, C++ | **10 of 10 machines inspected** on every patrol, all four attacks on the robot caught in 5 to 15 s |
 | Control | [**Ten Controllers, One Broken Elbow**](https://github.com/peeyushkumarmisra/fault-tolerant-controllers-broken-elbow)<br>PID, LQR, MPC, sliding mode, reinforcement learning and five more, benchmarked on an arm that loses its elbow mid-move, in a fast simulator I wrote. C++, Python, CasADi | **Planning beats tuning**: a planned recovery took eight controllers from 57 cm or more down to about 43 cm of deviation |
 
 ## How I work
