@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Piyush Mishra, robotics engineer. One bird in three stages: built from gears, drawn as a wireframe, then flying a figure 8. Born in Mechanics. Trained by Code. Becoming Autonomous.">
+<img src="assets/header.svg" width="100%" alt="Piyush Mishra, robotics engineer. One metal bird in three stages: copper with gears, green glowing code, then flying with a green glow. Born in Mechanics. Trained by Code. Becoming Autonomous.">
 
 # Hi, I'm Piyush
 
