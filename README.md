@@ -2,11 +2,11 @@
 
 # Hi, I'm Piyush
 
-I build robots that check an AI model's decision against physics before the motors move. I work in ROS 2, C++ and PyTorch, mostly on robot arms and mobile robots in simulation.
+**I build robot systems end to end: perception, learned policies, planning, control, and the safety layer that can overrule them.**
 
-I trained as a mechanical engineer, then took an MSc in Robotics at the University of Bristol as a Think Big Scholar.
+Five working systems so far, simulation-first, in ROS 2, C++ and PyTorch. My latest packs groceries: Gemini plans, a UR5e packs, and a physics check sends the plan back when the toilet paper won't fit.
 
-**Hiring for robotics, Physical AI, perception or control? [Message me on LinkedIn](https://www.linkedin.com/in/pkm29).** I'm based in India and available immediately.
+**Building robots? [Message me on LinkedIn](https://www.linkedin.com/in/pkm29).** I'm based in India and available immediately.
 
 ## Two robots at work
 
@@ -14,23 +14,30 @@ I trained as a mechanical engineer, then took an MSc in Robotics at the Universi
 |---|---|
 | [<img src="assets/packing.gif" width="100%" alt="A robot arm places toilet paper, two cans, an onion and an egg in a clear bag, then lifts the bag by its handle.">](https://github.com/peeyushkumarmisra/Physics-Aware-VLM-Packing) | [<img src="https://raw.githubusercontent.com/peeyushkumarmisra/VLA-Visual-Haptics/main/media/demo.gif" width="100%" alt="A robot arm squeezes and lifts a purple block, then drops it in the blue bin.">](https://github.com/peeyushkumarmisra/VLA-Visual-Haptics) |
 
-## Main projects
+## What I've built
 
-| Field | Project | What it does | Result |
-|---|---|---|---|
-| State estimation | [physics-informed-manipulator-ids](https://github.com/peeyushkumarmisra/physics-informed-manipulator-ids) | MSc dissertation. Detects tampered joint data on a 7-DOF KUKA iiwa by comparing it with the arm's physics. | **All 6 attacks detected** within 20 to 30 ms in the test run, 0.55% false positives |
-| Robot learning | [VLA-Visual-Haptics](https://github.com/peeyushkumarmisra/VLA-Visual-Haptics) | A vision-language-action model senses softness and weight by handling a block, then sorts it from a written instruction. | **81% success** on unseen blocks, zero wrong bins, trained on a 4 GB GPU |
-| Manipulation | [Physics-Aware-VLM-Packing](https://github.com/peeyushkumarmisra/Physics-Aware-VLM-Packing) | Gemini plans the packing order, a physics check approves every placement, and a UR5e packs the bag. | **8 of 8 orders completed**, up from 5, once refusals went back to Gemini. Nothing broken |
-| Navigation | [autonomous-navigation-security](https://github.com/peeyushkumarmisra/autonomous-navigation-security) | An inspection robot detects tampered machines and stops when its own wheels or gyro are faked. | **10 of 10 machines inspected**, 2% false alarms, all four attacks on the robot caught within 15 s |
-| Control | [fault-tolerant-controllers-broken-elbow](https://github.com/peeyushkumarmisra/fault-tolerant-controllers-broken-elbow) | Ten controllers, from PID to reinforcement learning, benchmarked on an arm that loses its elbow mid-move. | **Planning beats tuning**: a planned recovery took eight controllers to about 43 cm of deviation, from 57 cm or more |
+| Field | Project | Result |
+|---|---|---|
+| State estimation | [**Physics-informed intrusion detection**](https://github.com/peeyushkumarmisra/physics-informed-manipulator-ids)<br>MSc dissertation. Detects tampered joint data on a 7-DOF KUKA iiwa by comparing it with the arm's physics. C++, ROS 2, Pinocchio | **All 6 attacks detected**, 25 ms on average, at 0.55% false positives |
+| Robot learning | [**Visual-Haptics VLA**](https://github.com/peeyushkumarmisra/VLA-Visual-Haptics)<br>A vision-language-action model that senses softness and weight by handling an object, then sorts it from a written instruction. PyTorch, ONNX Runtime, ros2_control | **81% success on unseen blocks**, zero wrong bins, trained on a 4 GB GPU |
+| Manipulation | [**Physics-Aware VLM Packing**](https://github.com/peeyushkumarmisra/Physics-Aware-VLM-Packing)<br>Gemini plans the packing order, a physics check approves every placement, and a UR5e packs and lifts the bag. MuJoCo, Python | **8 of 8 orders packed**, nothing broken, 411 passing tests |
+| Navigation | [**Autonomous Navigation Security**](https://github.com/peeyushkumarmisra/autonomous-navigation-security)<br>An inspection robot that detects tampered machines and stops when its own wheels or gyro are faked. Nav2, Gazebo, C++ | **10 of 10 machines inspected** at 2% false alarms, all four attacks on the robot caught within 15 s |
+| Control | [**Ten Controllers, One Broken Elbow**](https://github.com/peeyushkumarmisra/fault-tolerant-controllers-broken-elbow)<br>PID, LQR, MPC, sliding mode, reinforcement learning and five more, benchmarked on an arm that loses its elbow mid-move. C++, Python, CasADi | **Planning beats tuning**: a planned recovery took eight controllers from 57 cm or more down to about 43 cm of deviation |
+
+## How I work
+
+- **I measure before I choose.** I trained a grasping policy with reinforcement learning, tested it against my own script over 200 grasps, and kept the script because it was gentler on the groceries.
+- **I put physics between the model and the motors.** A learned model proposes, and a check it can't talk its way past decides.
+- **I write down why.** Every main project runs in Docker, and four of the five come with tests and written design decisions.
 
 ## Earlier work
 
 - Mechanical: [engineering models in Python](https://github.com/peeyushkumarmisra/Build-Visualisation-of-Mechanical-Formulae), including an Otto cycle, a two-link arm and drag on a cyclist
 - Computer vision: [basketball dribble counter](https://github.com/peeyushkumarmisra/basketball_analysis), [text recognition in photos](https://github.com/peeyushkumarmisra/DrawingOnImage) and [marker tracking in video](https://github.com/peeyushkumarmisra/DrawingOnVideo)
 - Machine learning services: [wafer fault detection](https://github.com/peeyushkumarmisra/Wafer-Fault-Detection) and [credit default prediction](https://github.com/peeyushkumarmisra/Credit-Card-Default-Prediction), each a Flask API in Docker
-- MSc coursework: a two-link arm that learned to write from demonstrations, and a drift-free heading sensor on an 8-bit microcontroller (team of four)
 
 ## Tools
 
 C++17 · Python · ROS 2 · Nav2 · Gazebo · MuJoCo · PyTorch · ONNX Runtime · OpenCV · Eigen · Pinocchio · Docker · MATLAB/Simulink
+
+MSc Robotics, University of Bristol (Think Big Scholar) · BTech Mechanical Engineering, KIIT
