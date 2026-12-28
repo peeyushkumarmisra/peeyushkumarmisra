@@ -28,12 +28,12 @@ I trained as a mechanical engineer, moved into computer vision, then took an MSc
 | Navigation | [**Autonomous Navigation Security**](https://github.com/peeyushkumarmisra/Autonomous-Navigation-Security)<br>An inspection robot that detects tampered machines and stops when its own wheels or gyro are faked. Nav2, Gazebo, C++ | **10 of 10 machines inspected** on every patrol, all four attacks on the robot caught in 5 to 15 s |
 | State estimation | [**Physics-informed intrusion detection**](https://github.com/peeyushkumarmisra/Physics-Informed-Manipulator-IDS)<br>MSc dissertation. Detects tampered joint data on a 7-DOF KUKA iiwa by comparing it with the arm's physics. C++, ROS 2, Pinocchio | **All 6 attacks detected** in a Gazebo run, 25 ms on average, at 0.55% false positives |
 
-Everything runs in the Gazebo and MuJoCo simulators, inside Docker.
+Built in Gazebo, MuJoCo and a fast simulator I wrote, all inside Docker.
 
 ## How I work
 
 - **I measure before I choose.** I trained a grasping policy with reinforcement learning, tested it against my own script over 200 grasps, and kept the script because it was gentler on the groceries.
-- **I write down why.** Four of the five projects come with tests and written design decisions, and GitHub rebuilds and tests all five on every push.
+- **I write down why.** Four of the five projects come with tests and written design decisions, and GitHub checks all five on every code change.
 
 ## Earlier work
 
